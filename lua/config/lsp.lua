@@ -63,4 +63,4 @@ vim.lsp.config("*", {
 })
 
 -- Enable each language server by filename under the lsp/ folder
-vim.lsp.enable({ "gopls", "pyright", "luals", "ruff", "css_lsp" })
+vim.lsp.enable({ "gopls", "pyright", "luals", "ruff", "rust_analyzer", "css_lsp" })

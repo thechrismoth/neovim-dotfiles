@@ -1,7 +1,20 @@
-return{
-    "mg979/vim-visual-multi",
-    lazy = false,  -- Загружать сразу
-    keys = {       -- Явно указать ключи для загрузки
-        "<C-N>", "\\", "\\n", "\\A"
-    }
+return {
+  "brenton-leighton/multiple-cursors.nvim",
+  version = "*", -- Use the latest tagged version
+  opts = {},    -- This causes the plugin setup function to be called
+  keys = {
+    {
+      "<C-Down>",
+      "<Cmd>MultipleCursorsAddDown<CR>",
+      mode = { "n", "i", "x" },
+      desc = "Add a cursor then move down",
+    },
+    { "<C-Up>", "<Cmd>MultipleCursorsAddUp<CR>", mode = { "n", "i", "x" }, desc = "Add a cursor then move up" },
+    {
+      "<C-LeftMouse>",
+      "<Cmd>MultipleCursorsMouseAddDelete<CR>",
+      mode = { "n", "i" },
+      desc = "Add or remove a cursor",
+    },
+  },
 }
